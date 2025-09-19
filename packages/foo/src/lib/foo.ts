@@ -1,3 +1,3 @@
 export function foo(): string {
-  return 'foo test';
+  return 'foo test final';
 }
