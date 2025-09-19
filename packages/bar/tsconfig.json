@@ -4,6 +4,9 @@
   "include": [],
   "references": [
     {
+      "path": "../foo"
+    },
+    {
       "path": "./tsconfig.lib.json"
     }
   ]

@@ -14,7 +14,8 @@
       "fallbackCurrentVersionResolver": "disk",
       "versionActionsOptions": {
         "skipLockFileUpdate": true
-      }
+      },
+      "preserveLocalDependencyProtocols": true
     }
   },
   "plugins": [
