@@ -6,6 +6,17 @@
     "sharedGlobals": ["{workspaceRoot}/.github/workflows/ci.yml"]
   },
   "nxCloudId": "68cd18cbcb870d6db63f17e6",
+  "release": {
+    "version": {
+      "preVersionCommand": "nx run-many -t build",
+      "specifierSource": "conventional-commits",
+      "currentVersionResolver": "git-tag",
+      "fallbackCurrentVersionResolver": "disk",
+      "versionActionsOptions": {
+        "skipLockFileUpdate": true
+      }
+    }
+  },
   "plugins": [
     {
       "plugin": "@nx/js/typescript",
